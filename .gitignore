@@ -1,0 +1,10 @@
+# Ignore database files
+*.db
+
+# Ignore large CSV data files
+data/raw_data/
+data/processed_data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
